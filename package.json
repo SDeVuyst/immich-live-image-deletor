@@ -1,0 +1,19 @@
+{
+  "name": "immich-live-image-deletor",
+  "version": "0.1.0",
+  "description": "Deletes the video component of Immich Live Photos via the Immich API.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "node -c src/index.js && node -c src/immich.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  }
+}
+
